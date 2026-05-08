@@ -38,7 +38,7 @@
 <script>fetch('https://apt2.borunoff.ru/metrica');</script>
 ```
 
-Веб-интерфейс доступен по `https://apt.borunoff.ru`
+Веб-интерфейс доступен по `https://apt2.borunoff.ru`
 
 Логин: admin@test.com
 
